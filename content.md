@@ -51,7 +51,7 @@ I completed an M.A. in Philosophy at the Chinese University of Hong Kong (2022).
 
 ## News
 
-- **Sep 2026** — Presented *Principled Variation in Lyrics Segmentation* in General Session A: Prosody at [EACL-13](https://eacl-13.sciencesconf.org/) in Paris on 2 September 2026 — [Abstract](files/eacl-abstract.pdf) [Slides](files/wong-2026-lyrics-slides.pdf)
+- **Sep 2026** — Presented *Principled Variations in Lyrics Segmentation* in General Session A: Prosody at [EACL-13](https://eacl-13.sciencesconf.org/) in Paris on 2 September 2026 — [Abstract](files/eacl-abstract.pdf) [Slides](files/wong-2026-lyrics-slides.pdf)
 - **May 2026** — Published *FLaP FIRST* Vol. 2 (editor-in-chief) — [read online](https://flapfirstjournal.wordpress.com/issues/)
 - **Mar 2026** — Achieved the status of Associate Fellow at [AdvanceHE](https://advance-he.ac.uk/)
 - **Feb 2026** — Completed qualifying exam. Manuscript: *Ocular Signature of Harm-related Moral Judgments*  — [PDF](files/crp-20260114.pdf)
@@ -123,7 +123,7 @@ In music video subtitling, spatial breaks segment Chinese lyric lines at preferr
 
 ## Recent
 
-> **Principled Variation in Lyrics Segmentation**
+> **Principled Variations in Lyrics Segmentation**
 > General Session A: Prosody, 13th Conference of the European Association for Chinese Linguistics (EACL-13), Campus Condorcet, Paris-Aubervilliers, France · 2 September 2026
 > [Abstract](files/eacl-abstract.pdf) [Slides](files/wong-2026-lyrics-slides.pdf)
 
