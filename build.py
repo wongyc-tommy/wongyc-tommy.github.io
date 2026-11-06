@@ -42,7 +42,7 @@ AUTHOR = "Tommy YC Wong"
 AUTHOR_ZH = "黃昱翔"
 ORCID = "https://orcid.org/0009-0008-2769-3536"
 AFFILIATION = "Hong Kong Baptist University"
-FOOTER = "© 2026 Tommy YC Wong · Last updated July 2026"
+FOOTER = "© 2026 Tommy YC Wong · Last updated November 2026"
 
 ROOT = Path(__file__).parent
 SOURCE = ROOT / "content.md"

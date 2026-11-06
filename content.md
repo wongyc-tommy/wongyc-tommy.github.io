@@ -41,17 +41,17 @@
 - [Download CV](files/wong-cv.pdf)
 # About
 
-<!-- description: Tommy YC Wong (黃昱翔) is a PhD student in linguistics at Hong Kong Baptist University, working on the linguistics–ethics interface, eye-tracking, prosody, and orthography. -->
+<!-- description: Tommy YC Wong (黃昱翔) is a PhD student in linguistics at Hong Kong Baptist University, working on the variability of moral judgments, moral cognition, eye-tracking, prosody, and orthography. -->
 
 Welcome to my site! 
 
-I study what kind of cognitive system allows people to make moral judgments the way we do. Currently, I am doing a PhD in linguistics, supervised by [Prof. Lian-Hee WEE](https://eng.hkbu.edu.hk/en/people/academic-staff/wee-lian-hee.html) at Hong Kong Baptist University. My dissertation project explores whether grammatical frameworks adequately explain how people make moral judgments. My wider interests include eye-tracking, prosody, and orthography.
+I study what kind of cognitive system allows people to make moral judgments the way we do. Currently, I am doing a PhD in linguistics, supervised by [Prof. Lian-Hee WEE](https://eng.hkbu.edu.hk/en/people/academic-staff/wee-lian-hee.html) at Hong Kong Baptist University. My dissertation project, *Optimized Ethical Grammar: Ranked Constraints and Moral Variability*, explores whether grammatical frameworks adequately explain how people make moral judgments and why those judgments vary. My wider interests include moral cognition, eye-tracking, prosody, and orthography.
 
 I completed an M.A. in Philosophy at the Chinese University of Hong Kong (2022). I edit a student-led journal [*FLaP FIRST: Journal for Formal Linguistics and Philosophy*](https://flapfirstjournal.wordpress.com/) (ISSN: 3105-6415). I am an Associate Fellow of AdvanceHE (AFHEA).
 
 ## News
 
-- **May 2026** — Abstract accepted by a linguistics conference [EACL-13](https://eacl-13.sciencesconf.org/). Abstract: *Principled Variations in Lyrics Segmentation* [PDF](files/eacl-abstract.pdf)
+- **Sep 2026** — Presented *Principled Variation in Lyrics Segmentation* in General Session A: Prosody at [EACL-13](https://eacl-13.sciencesconf.org/) in Paris on 2 September 2026 — [Abstract](files/eacl-abstract.pdf) [Slides](files/wong-2026-lyrics-slides.pdf)
 - **May 2026** — Published *FLaP FIRST* Vol. 2 (editor-in-chief) — [read online](https://flapfirstjournal.wordpress.com/issues/)
 - **Mar 2026** — Achieved the status of Associate Fellow at [AdvanceHE](https://advance-he.ac.uk/)
 - **Feb 2026** — Completed qualifying exam. Manuscript: *Ocular Signature of Harm-related Moral Judgments*  — [PDF](files/crp-20260114.pdf)
@@ -59,25 +59,25 @@ I completed an M.A. in Philosophy at the Chinese University of Hong Kong (2022).
 
 # Research
 
-<!-- description: Research projects on the grammatical system of ethical behaviour, eye movements in moral judgment, and lyric segmentation in Cantonese music video subtitling. -->
+<!-- description: Research projects on optimized ethical grammar and moral variability, eye movements in moral judgment, and lyric segmentation in Cantonese music video subtitling. -->
 
-### The Grammatical System of Ethical Behaviours
+### Optimized Ethical Grammar: Ranked Constraints and Moral Variability
 
-*Linguistics–ethics interface · Moral language*
+*Moral variability · Ranked constraints · Moral cognition*
 
-My PhD research. [Placeholder — describe the project in 3–5 sentences: the central research question, your approach, and what is at stake.]
+My PhD research asks how people who share the same moral values still reach different moral judgments. I propose that people share a universal set of constraints on which actions are morally acceptable but rank them differently: when constraints conflict, as in moral dilemmas, the higher-ranked constraint decides. This Optimized Ethical Grammar (OEG) predicts that people prefer different actions in the same situation, that some actions are accepted more often than others in a systematic order, and that some actions are rejected by everyone. Applied to cross-cultural trolley-dilemma data (Bago et al. 2022; 19,340 people in 42 countries), it predicts the observed order of acceptance across four dilemmas. Unlike models that weigh competing factors, OEG rules out patterns of judgment that never occur. I will test its predictions in a within-subject experiment; the model also offers a traceable decision procedure for AI agents facing moral conflicts and a way to forecast how populations respond to new policies.
 
-### Eye Movements in Moral Judgments
+### Ocular Signature of Moral Judgments
 
 *Eye-tracking · Moral cognition*
 
 An eye-tracking experiment (*N* = 30) shows that harm-related moral judgments carry a distinctive ocular signature — increased pupil diameter and faster orienting towards the self-avatar — emerging within seconds of deliberation. See the manuscript *Ocular Signature of Harm-related Moral Judgments* [pdf](files/crp-20260114.pdf). I am currently designing stimuli for a follow-up study comparing eye movement patterns of moral and grammatical judgments.
 
-### Lyric Segmentation in Music Video Subtitling
+### The Grammatical System of Lyric Segmentation in Music Video Subtitling
 
 *Prosody · Syntax–music interface · Cantonese*
 
-In music video subtitling, spatial breaks segment Chinese lyric lines at preferred positions. This project uncovers the grammatical principles governing the interface between visual presentation, syntax, and musical prosody in Cantonese songs — promising insight into Cantonese prosody where evidence from tone sandhi is lacking. To be presented at EACL-13 (Paris, September 2026) — [Abstract](files/eacl-abstract.pdf).
+In music video subtitling, spatial breaks segment Chinese lyric lines at preferred positions. This project uncovers the grammatical principles governing the interface between visual presentation, syntax, and musical prosody in Cantonese songs — promising insight into Cantonese prosody where evidence from tone sandhi is lacking. Presented at EACL-13 (Paris, 2 September 2026) — [Abstract](files/eacl-abstract.pdf) [Slides](files/wong-2026-lyrics-slides.pdf).
 
 # Publications
 
@@ -87,7 +87,7 @@ In music video subtitling, spatial breaks segment Chinese lyric lines at preferr
 
 > **Ocular Signature of Harm-related Moral Judgments**
 > **Wong, Tommy Y.C.** (2026)
-> Manuscript (qualifying exam paper), Hong Kong Baptist University
+> Manuscript in preparation
 > [PDF](files/crp-20260114.pdf)
 
 > **Creative Adaptations of Chinese Orthography**
@@ -121,13 +121,11 @@ In music video subtitling, spatial breaks segment Chinese lyric lines at preferr
 
 <!-- description: Conference presentations, guest lectures and seminar talks by Tommy YC Wong on linguistics, moral cognition, and philosophy. -->
 
-## Upcoming
-
-> **Principled Variations in Lyrics Segmentation**
-> EACL-13, Paris, France · September 2026
-> [Abstract](files/eacl-abstract.pdf)
-
 ## Recent
+
+> **Principled Variation in Lyrics Segmentation**
+> General Session A: Prosody, 13th Conference of the European Association for Chinese Linguistics (EACL-13), Campus Condorcet, Paris-Aubervilliers, France · 2 September 2026
+> [Abstract](files/eacl-abstract.pdf) [Slides](files/wong-2026-lyrics-slides.pdf)
 
 > **Using Eye-tracking in Research**
 > Guest lecture, LANG7110 Research Methodology (M.A. course), Hong Kong Baptist University · 13 November 2025
@@ -150,7 +148,7 @@ A brief overview — the full CV is available as a PDF.
 
 ## Education
 
-- **Ph.D. in Linguistics (in progress)** — Hong Kong Baptist University, since September 2024
+- **Ph.D. in Linguistics (in progress)** — Hong Kong Baptist University, since September 2024. Supervisor: Prof. Lian-Hee Wee. Topic: *Optimized Ethical Grammar: Ranked Constraints and Moral Variability*
 - **M.A. in Philosophy** — Chinese University of Hong Kong, 2022
 - **B.A. in English Language and Literature (First Class Honours)**, minor in Religion, Philosophy, and Ethics — Hong Kong Baptist University, 2020. Thesis: *Anthropocentrism and Alternatives*
 
@@ -162,19 +160,28 @@ A brief overview — the full CV is available as a PDF.
 
 ## Teaching
 
+- **Teaching Assistant, LANG 7680 Language, Politics, and Identity** — HKBU
 - **Teaching Assistant, ENGL 2016 Sounds of English around the World** — HKBU, 2024–25 Semester 2
 - **Teaching Assistant, ENGL 3026 Introduction to Language Disorders** — HKBU, 2024–25 Semester 1
-- **Demonstrator, Program of Improv Games for Lively English Teaching (PIGLET)** — 2021–2023, ~67 videos on [YouTube](https://www.youtube.com/channel/UCk_TYMIPgaa8T13WNJGiqLg/videos)
+- **Co-author, *The Oral English Improvement Program Training Manual*** — Program of Improv Games for Lively English Teaching (PIGLET), 2021–2023
+- **Demonstrator, PIGLET** — 2021–2023, ~67 supplementary videos on [YouTube](https://www.youtube.com/channel/UCk_TYMIPgaa8T13WNJGiqLg/videos)
 
 ## Service
 
 - ***FLaP FIRST: Journal for Formal Linguistics and Philosophy*** — Editor (vol. 1, 2025); Editor-in-Chief (vol. 2, 2026); Editor (vol. 3, forthcoming)
-- **Formal Language and Philosophy (FLaP) reading circle, HKBU** — founding member (2020–present); convenor (2020–2022, 2024–present)
+- **Formal Language and Philosophy (FLaP) reading circle, HKBU** — founding member (2020–present); convenor (Sep 2020 – Jun 2022, Aug 2024 – present)
 - **Heterotopic Junction Conference on Language, Literature, and Culture (HJC-2)** — committee member, HKBU, April 2022
 - **Philosophy, Ethics, and Religious Studies (PERS) reading circle, HKBU** — member, 2017–2019
 
 ## Research & Professional Experience
 
-- **Part-time Research Associate** — Choi Chang Sau Qin Making Society monograph, Representative List of the Intangible Cultural Heritage of Hong Kong (investigators: Mr Kelwin Kwan and Prof Lian-Hee Wee), June–October 2025
-- **Project Assistant** — Hong Kong Baptist University, April 2021 – June 2022 (projects with Dr Tammy Lai-Ming Ho and Dr Magdalen Ki)
+- **Associate Fellow of the Higher Education Academy (AFHEA)** — Advance HE, 2026
+- **Part-time Research Associate** — *Representative List of the Intangible Cultural Heritage of Hong Kong Monographs: Artistic Heritage of the Choi Chang Sau Qin Making Society* (investigators: Mr Kelwin Kwan and Prof Lian-Hee Wee), June–October 2025
+- **Project Assistant** — Hong Kong Baptist University, April 2021 – June 2022 (*Hong Kong Student Voices, Empowerment, and Civic Engagement via Creative Learning and Writing*, with Dr Tammy Lai-Ming Ho; *From Local to Global: Multimedial Literacy and Performance*, with Dr Magdalen Ki)
 - **Eco Guide** — World Wildlife Fund Hong Kong, 2019–2020
+
+## Skills
+
+- **Languages** — English (IELTS Academic 2026: Band 8.0), Cantonese (native), Putonghua (proficient)
+- **Statistics** — R and Python (mixed-effects models, machine learning, web scraping)
+- **Experiments** — EyeLink eye-tracking; SR Research Experiment Builder
