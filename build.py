@@ -42,13 +42,13 @@ AUTHOR = "Tommy YC Wong"
 AUTHOR_ZH = "黃昱翔"
 ORCID = "https://orcid.org/0009-0008-2769-3536"
 AFFILIATION = "Hong Kong Baptist University"
-FOOTER = "© 2026 Tommy YC Wong · Last updated November 2026"
+FOOTER = "© 2026 Tommy YC Wong · Last updated December 2026"
 
 ROOT = Path(__file__).parent
 SOURCE = ROOT / "content.md"
-CSS_VERSION = "10"
+CSS_VERSION = "12"
 
-MD = markdown.Markdown(extensions=["nl2br", "sane_lists", "md_in_html"])
+MD = markdown.Markdown(extensions=["nl2br", "sane_lists", "md_in_html", "fenced_code"])
 
 
 def separate_quotes(md_text):
@@ -224,11 +224,15 @@ def main():
         sys.exit("content.md only has a Profile section — add some tabs.")
 
     # First tab is the homepage; the rest get their own directory.
+    # "# Parent / Child" is a sub-page at /parent/child/, kept out of the nav.
     for i, s in enumerate(sections):
-        s["slug"] = "" if i == 0 else slugify(s["title"])
+        parts = s["title"].split(" / ")
+        s["title"] = parts[-1]
+        s["slug"] = "" if i == 0 else "/".join(slugify(p) for p in parts)
         s["path"] = "/" if i == 0 else f"/{s['slug']}/"
-        s["up"] = "" if i == 0 else "../"
+        s["up"] = "../" * len(parts) if i else ""
         s["out"] = ROOT / ("index.html" if i == 0 else f"{s['slug']}/index.html")
+    tabs = [s for s in sections if "/" not in s["slug"]]
 
     profile_html = externalise(render(profile_md))
 
@@ -249,10 +253,10 @@ def main():
         nav = "\n".join(
             '      <li><a href="{href}"{cls}>{label}</a></li>'.format(
                 href=s["up"] + (t["slug"] + "/" if t["slug"] else "") or "./",
-                cls=' class="active"' if t is s else "",
+                cls=' class="active"' if t["slug"] == s["slug"].split("/")[0] else "",
                 label=html.escape(t["title"]),
             )
-            for t in sections
+            for t in tabs
         )
 
         page = PAGE.format(

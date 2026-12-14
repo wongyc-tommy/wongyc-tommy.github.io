@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orb — Tommy YC Wong</title>
+  <meta name="description" content="Orb, an on-screen AI portal inspired by Microsoft Office&#x27;s paper clip: chat with LLMs, and drop the orb on a window to add what&#x27;s in it as context.">
+  <meta name="author" content="Tommy YC Wong">
+  <link rel="canonical" href="https://wongyc-tommy.github.io/projects/orb/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Orb — Tommy YC Wong">
+  <meta property="og:description" content="Orb, an on-screen AI portal inspired by Microsoft Office&#x27;s paper clip: chat with LLMs, and drop the orb on a window to add what&#x27;s in it as context.">
+  <meta property="og:url" content="https://wongyc-tommy.github.io/projects/orb/">
+  <meta property="og:image" content="https://wongyc-tommy.github.io/images/profile.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css?v=12">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%231f4e6e'/><text x='50' y='68' font-size='52' font-family='Georgia,serif' fill='white' text-anchor='middle'>W</text></svg>">
+</head>
+<body>
+
+<header>
+  <div class="container header-inner">
+    <nav><ul>
+      <li><a href="../../">About</a></li>
+      <li><a href="../../research/">Research</a></li>
+      <li><a href="../../projects/" class="active">Projects</a></li>
+      <li><a href="../../publications/">Publications</a></li>
+      <li><a href="../../talks/">Talks</a></li>
+      <li><a href="../../cv/">CV</a></li>
+    </ul>
+    <p class="nav-footer">© 2026 Tommy YC Wong · Last updated December 2026</p></nav>
+  </div>
+</header>
+
+<main>
+  <div class="container layout">
+    <aside id="profile">
+<img class="portrait" src="../../images/profile.jpg" alt="Portrait of Tommy YC Wong">
+<p><strong>Tommy YC WONG</strong><br />
+<strong>黃昱翔</strong></p>
+<ul>
+<li><a href="mailto:wongyc.tommy@gmail.com">wongyc.tommy@gmail.com</a></li>
+<li><a href="https://orcid.org/0009-0008-2769-3536" target="_blank" rel="noopener noreferrer">ORCID</a></li>
+<li><a href="https://www.researchgate.net/profile/Tommy-Wong-18?ev=hdr_xprf" target="_blank" rel="noopener noreferrer">Research Gate</a></li>
+<li><a href="../../files/wong-cv.pdf">Download CV</a></li>
+</ul>
+    </aside>
+    <div id="content">
+<p><a href="../../projects/">← All projects</a></p>
+<h1>Orb — an on-screen AI portal inspired by Microsoft Office's paper clip</h1>
+
+<p><strong>macOS (Swift) · Windows ([STACK]) · multi-provider LLMs · agent sandboxing · voice input</strong> <!-- TODO: Windows tech stack --><br />
+Beta, 2026 · ~30 invited testers · Code [LINK] <!-- TODO: link the code or delete "Code" --></p>
+<iframe class="demo" src="../../projects/orb/demo.html" loading="lazy" title="Animated demo, 20 seconds: the orb is dragged onto a PDF, a web page and a Word draft; asked to back up a claim, it shows the exact sentence to add, and after Confirm the sentence appears in the Word draft."></iframe>
+
+<p class="small muted">The paper, article and essay in the demo are made-up examples.</p>
+
+<h2>The problem</h2>
+<p>Asking an AI about something on your screen usually means copying text, switching apps and pasting it into a chat window. Orb removes that step: you drop the orb on a document, web page or email and ask about it, typed or spoken.</p>
+<h2>What it does</h2>
+<ul>
+<li><strong>Drop and ask.</strong> Drop the orb on a window and ask about what is in it. Orb reads the content through macOS accessibility and app automation (Word, Chrome, Mail and others).</li>
+<li><strong>Talk to it.</strong> Hold Right ⌥ (or press and hold the orb) and speak. Speech is recognised on the device.</li>
+<li><strong>Bring your own AI.</strong> Works with OpenAI (API key or ChatGPT plan), Claude (API key or Claude Code login) and DeepSeek. Optional web search through Tavily, Brave, Exa or Serper.</li>
+<li><strong>Act, with permission.</strong> Orb can do things such as adding a calendar event, but only after the user clicks <strong>Confirm</strong>.</li>
+</ul>
+<h2>How it works</h2>
+<pre><code> macOS app (Swift)                 Agent host (Node.js)              AI provider
+ ┌───────────────────┐   local    ┌──────────────────────────┐      ┌─────────────┐
+ │ orb UI, voice,    │ ─────────▶ │ agent session            │ ───▶ │ OpenAI /    │
+ │ screen + app      │  protocol  │ permission bridge        │      │ Claude /    │
+ │ reading, Keychain │ ◀───────── │ sandboxed shell          │ ◀─── │ DeepSeek    │
+ └───────────────────┘            └──────────────────────────┘      └─────────────┘
+          ▲                                   │
+          └──── Confirm / Deny prompts ◀──────┘
+</code></pre>
+<p>[One or two sentences on how the Windows version differs.] <!-- TODO: how the Windows version differs --></p>
+<h2>Safety by design</h2>
+<p>An assistant that can read your screen and act on your behalf has to be predictable. Orb's agent runs under four rules:</p>
+<ol>
+<li><strong>Nothing changes without a click.</strong> Every write, edit or calendar change is sent to the user as a Confirm/Deny prompt. Cancelling a request withdraws every approval still pending.</li>
+<li><strong>The agent only sees what it is given.</strong> File access is limited to the folder or documents the user hands over. The rest of the home folder, external drives and system temp folders are blocked, and some paths are protected outright.</li>
+<li><strong>No network by default.</strong> The agent's shell starts with an empty network allow-list. Any connection has to be approved.</li>
+<li><strong>Your data stays yours.</strong> API keys are kept in the macOS Keychain. Questions go only to the AI provider the user chose, under their own account, and nothing is sent to me.</li>
+</ol>
+<p>The permission and sandbox logic is covered by 24 automated tests.</p>
+<h2>Results</h2>
+<ul>
+<li>Shipped as an invite-only beta to about 30 testers on macOS and Windows.</li>
+<li>[One concrete outcome, such as "testers used it N times a week" or a short quote from a tester, used with their permission.] <!-- TODO: one concrete outcome --></li>
+<li>[One thing you changed because of tester feedback.] <!-- TODO: one change made from tester feedback --></li>
+</ul>
+<h2>What I learned</h2>
+<ul>
+<li>[Example: designing permission prompts that are safe without becoming annoying.] <!-- TODO: lesson 1 --></li>
+<li>[Example: the differences between provider APIs and authentication flows.] <!-- TODO: lesson 2 --></li>
+<li>[Example: shipping and supporting software that is not signed with an Apple Developer ID.] <!-- TODO: lesson 3 --></li>
+</ul>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    © 2026 Tommy YC Wong · Last updated December 2026
+  </div>
+</footer>
+
+</body>
+</html>

@@ -19,6 +19,8 @@
     scholar/orcid/github recognised by URL, files/ → download).
   - "## Heading" is a section heading inside a tab.
   - "### Heading" is a smaller sub-heading (project titles, years).
+  - "# Parent / Child" makes a sub-page at /parent/child/ that is not
+    in the navigation, e.g. "# Projects / Orb" -> /projects/orb/.
   - Quote blocks (lines starting with ">") render as bordered cards —
     use them for publications and talks.
   - Any link pointing into files/ renders as a download button.
@@ -47,10 +49,11 @@ Welcome to my site!
 
 I study what kind of cognitive system allows people to make moral judgments the way we do. Currently, I am doing a PhD in linguistics, supervised by [Prof. Lian-Hee WEE](https://eng.hkbu.edu.hk/en/people/academic-staff/wee-lian-hee.html) at Hong Kong Baptist University. My dissertation project, *Optimized Ethical Grammar: Ranked Constraints and Moral Variability*, explores whether grammatical frameworks adequately explain how people make moral judgments and why those judgments vary. My wider interests include moral cognition, eye-tracking, prosody, and orthography.
 
-I completed an M.A. in Philosophy at the Chinese University of Hong Kong (2022). I edit a student-led journal [*FLaP FIRST: Journal for Formal Linguistics and Philosophy*](https://flapfirstjournal.wordpress.com/) (ISSN: 3105-6415). I am an Associate Fellow of AdvanceHE (AFHEA).
+I completed an M.A. in Philosophy at the Chinese University of Hong Kong (2022). I edit a student-led journal [*FLaP FIRST: Journal for Formal Linguistics and Philosophy*](https://flapfirstjournal.wordpress.com/) (ISSN: 3105-6415). I am an Associate Fellow of AdvanceHE (AFHEA). I also build things for fun (AI tools, data pipelines, research software); see [Projects](projects/).
 
 ## News
 
+- **Dec 2026** — Launched a [Projects](projects/) page, starting with Orb, an on-screen AI portal inspired by Microsoft Office's paper clip.
 - **Sep 2026** — Presented *Principled Variations in Lyrics Segmentation* in General Session A: Prosody at [EACL-13](https://eacl-13.sciencesconf.org/) in Paris on 2 September 2026 — [Abstract](files/eacl-abstract.pdf) [Slides](files/wong-2026-lyrics-slides.pdf)
 - **May 2026** — Published *FLaP FIRST* Vol. 2 (editor-in-chief) — [read online](https://flapfirstjournal.wordpress.com/issues/)
 - **Mar 2026** — Achieved the status of Associate Fellow at [AdvanceHE](https://advance-he.ac.uk/)
@@ -78,6 +81,95 @@ An eye-tracking experiment (*N* = 30) shows that harm-related moral judgments ca
 *Prosody · Syntax–music interface · Cantonese*
 
 In music video subtitling, spatial breaks segment Chinese lyric lines at preferred positions. This project uncovers the grammatical principles governing the interface between visual presentation, syntax, and musical prosody in Cantonese songs — promising insight into Cantonese prosody where evidence from tone sandhi is lacking. Presented at EACL-13 (Paris, 2 September 2026) — [Abstract](files/eacl-abstract.pdf) [Slides](files/wong-2026-lyrics-slides.pdf).
+
+# Projects
+
+<h1>Projects</h1>
+
+<!-- description: Software Tommy YC Wong has built with LLMs. -->
+
+Software I have built with LLMs.
+
+> **Orb** <span class="badge">Beta</span>
+> An on-screen AI portal, inspired by Microsoft Office's paper clip: chat with LLMs, and drop the orb on a window to add what's in it as context.
+> *Swift · LLMs · agent sandboxing · voice*
+> [Read more →](projects/orb/)
+
+> **A corpus of moral judgment** <span class="badge">In progress</span>
+> How far can human societies disagree over which actions are right and which are wrong? I identified recurring patterns of moral judgment using this corpus.
+> *Python · local LLMs · evaluation · corpus*
+
+> **vsub** <span class="badge">In progress</span>
+> A bot to insert intuitive spaces into lyrics subtitles, based on data from syntax and prosody.
+> *Python · speech-to-text · CLI*
+
+> **Ocular signatures of moral judgments: analysis pipeline** <span class="badge">In progress</span>
+> My eye-tracking analysis pipeline, run on synthetic data.
+> *Python · statistics · eye-tracking*
+
+# Projects / Orb
+
+<!-- description: Orb, an on-screen AI portal inspired by Microsoft Office's paper clip: chat with LLMs, and drop the orb on a window to add what's in it as context. -->
+
+[← All projects](projects/)
+
+<h1>Orb — an on-screen AI portal inspired by Microsoft Office's paper clip</h1>
+
+**macOS (Swift) · Windows ([STACK]) · multi-provider LLMs · agent sandboxing · voice input** <!-- TODO: Windows tech stack -->
+Beta, 2026 · ~30 invited testers · Code [LINK] <!-- TODO: link the code or delete "Code" -->
+
+<iframe class="demo" src="projects/orb/demo.html" loading="lazy" title="Animated demo, 20 seconds: the orb is dragged onto a PDF, a web page and a Word draft; asked to back up a claim, it shows the exact sentence to add, and after Confirm the sentence appears in the Word draft."></iframe>
+
+<p class="small muted">The paper, article and essay in the demo are made-up examples.</p>
+
+## The problem
+
+Asking an AI about something on your screen usually means copying text, switching apps and pasting it into a chat window. Orb removes that step: you drop the orb on a document, web page or email and ask about it, typed or spoken.
+
+## What it does
+
+- **Drop and ask.** Drop the orb on a window and ask about what is in it. Orb reads the content through macOS accessibility and app automation (Word, Chrome, Mail and others).
+- **Talk to it.** Hold Right ⌥ (or press and hold the orb) and speak. Speech is recognised on the device.
+- **Bring your own AI.** Works with OpenAI (API key or ChatGPT plan), Claude (API key or Claude Code login) and DeepSeek. Optional web search through Tavily, Brave, Exa or Serper.
+- **Act, with permission.** Orb can do things such as adding a calendar event, but only after the user clicks **Confirm**.
+
+## How it works
+
+```
+ macOS app (Swift)                 Agent host (Node.js)              AI provider
+ ┌───────────────────┐   local    ┌──────────────────────────┐      ┌─────────────┐
+ │ orb UI, voice,    │ ─────────▶ │ agent session            │ ───▶ │ OpenAI /    │
+ │ screen + app      │  protocol  │ permission bridge        │      │ Claude /    │
+ │ reading, Keychain │ ◀───────── │ sandboxed shell          │ ◀─── │ DeepSeek    │
+ └───────────────────┘            └──────────────────────────┘      └─────────────┘
+          ▲                                   │
+          └──── Confirm / Deny prompts ◀──────┘
+```
+
+[One or two sentences on how the Windows version differs.] <!-- TODO: how the Windows version differs -->
+
+## Safety by design
+
+An assistant that can read your screen and act on your behalf has to be predictable. Orb's agent runs under four rules:
+
+1. **Nothing changes without a click.** Every write, edit or calendar change is sent to the user as a Confirm/Deny prompt. Cancelling a request withdraws every approval still pending.
+2. **The agent only sees what it is given.** File access is limited to the folder or documents the user hands over. The rest of the home folder, external drives and system temp folders are blocked, and some paths are protected outright.
+3. **No network by default.** The agent's shell starts with an empty network allow-list. Any connection has to be approved.
+4. **Your data stays yours.** API keys are kept in the macOS Keychain. Questions go only to the AI provider the user chose, under their own account, and nothing is sent to me.
+
+The permission and sandbox logic is covered by 24 automated tests.
+
+## Results
+
+- Shipped as an invite-only beta to about 30 testers on macOS and Windows.
+- [One concrete outcome, such as "testers used it N times a week" or a short quote from a tester, used with their permission.] <!-- TODO: one concrete outcome -->
+- [One thing you changed because of tester feedback.] <!-- TODO: one change made from tester feedback -->
+
+## What I learned
+
+- [Example: designing permission prompts that are safe without becoming annoying.] <!-- TODO: lesson 1 -->
+- [Example: the differences between provider APIs and authentication flows.] <!-- TODO: lesson 2 -->
+- [Example: shipping and supporting software that is not signed with an Apple Developer ID.] <!-- TODO: lesson 3 -->
 
 # Publications
 
